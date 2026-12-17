@@ -3,7 +3,7 @@
 This code is directly related to our manuscript submitted to the Pattern Analysis and Applications We encourage readers to cite the manuscript when using this code and welcome submissions to Pattern Analysis and Applications.
 
 
-![总框架图]([https://github.com/user-attachments/assets/3c3d4935-f7c5-4400-9046-2f32cd2ffeca](https://github.com/daskdahd/Ptc-Net/commit/5abd00e7b8d179f9ff7541b56a5f9638d86fd1ca))
+![总框架图](https://github.com/daskdahd/Ptc-Net/commit/5abd00e7b8d179f9ff7541b56a5f9638d86fd1ca)
 ![总框架图](https://github.com/user-attachments/assets/3c3d4935-f7c5-4400-9046-2f32cd2ffeca)
 
 
