@@ -1,6 +1,6 @@
 # Ptc-Net
 # Mam-Unet
-This code is directly related to our manuscript submitted to the Signal,image and video processed. We encourage readers to cite the manuscript when using this code and welcome submissions to Pattern Analysis and Applications.
+This code is directly related to our manuscript submitted to the Pattern Analysis and Applications We encourage readers to cite the manuscript when using this code and welcome submissions to Pattern Analysis and Applications.
 
 
 
@@ -14,23 +14,12 @@ This code is directly related to our manuscript submitted to the Signal,image an
 ✨ Core Features
 
 
-• A Context Anchor Attention High-Level Screening-feature Fusion Pyramid Net
-works(CAHS) is proposed. By deploying horizontally-vertically cascaded convolu
-tions and group-wise independent spatial modeling in the encoder-decoder bridge,
- CAHSenables precise spatial coordinate perception and adaptive weight modulation
- of multi-scale encoder features. 
+Propose a Prompt-Aware Guidance Mechanism (PAGM). By introducing a dynamic sparse attention scheme with a Top-k selection strategy, PAGM adaptively recalibrates input features, suppressing redundant computations while enhancing salient semantic responses. This design enables efficient modeling of global dependencies in high-resolution scenarios and significantly improves the model’s robustness to noise and its semantic focusing capability in complex industrial backgrounds.
 
- 
- • A Cross-Stage Partial Feature Enhancement Layer(CSFEL) is proposed. It incor
-porates progressive multi-block convolutional structures and cross-stage partial
- connection mechanisms. CSFEL conducts hierarchical and progressive information
- enhancement on encoder features across different semantic levels, thereby improv
-ing feature representation capability.
+Propose a Context-Guided Fusion Mechanism (CGFM). CGFM constructs a heterogeneous dual-path architecture that captures high-frequency local details and long-range contextual dependencies, respectively. Combined with a lightweight channel gating mechanism for adaptive feature reweighting, it effectively alleviates over-smoothing and detail loss in conventional fusion strategies, thereby significantly enhancing the model’s ability to perceive small defects and ambiguous boundaries.
+	
+Propose a Token Statistics–Driven Transformer (TSTD). TSTD introduces a competition-based attention reweighting mechanism driven by token statistics, transforming feature updates from uniform propagation to selective enhancement. This enables more discriminative semantic reorganization during the decoding stage, thereby improving semantic consistency and structural preservation, while optimizing overall representation quality without incurring significant computational overhead.
 
-
- • A TransMamba Block network is proposed. Built upon the TransMamba architec
-ture, it performs global sequence dependency modeling and long-range contextual
- information capture on the deepest encoder features. 
 
  Environment Configuration
 
