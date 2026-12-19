@@ -1,5 +1,4 @@
 # Ptc-Net
-# Mam-Unet
 This code is directly related to our manuscript submitted to the Pattern Analysis and Applications We encourage readers to cite the manuscript when using this code and welcome submissions to Pattern Analysis and Applications.
 
 
