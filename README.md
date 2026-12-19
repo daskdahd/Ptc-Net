@@ -20,9 +20,6 @@ Propose a Token Statistics–Driven Transformer (TSTD). TSTD introduces a compet
 
 
  Environment Configuration
-
-
- 
 torch
 
 
