@@ -41,7 +41,6 @@ h5py==2.10.0
 
 labelme==3.16.7
 
-mamba_ssm  == 2.2.4
 
 
 
